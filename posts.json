@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-02-28T00:03:20",
+    "text": "🏭 СтройБилд Групп | Промышленные полы, которые выдерживают всё: заливка, затирка, упрочнение 🔨\n\nСклад, цех, производство, парковка — везде, где пол должен работать на износ, нужен особый подход. Мы делаем промышленные бетонные полы, которые не пылят, не трескаются и служат годами без ремонта.\n\nНаш к…",
+    "has_media": true,
+    "media_file_id": "AgACAgIAAyEFAATBZ8rPAAMtaaIwyJgxOUM5pKLhDNJmiHLJsHYAAmoWaxvUfxBJfAd0fiEC9JwBAAMCAAN5AAM6BA",
+    "media_type": "photo"
+  },
+  {
+    "date": "2026-02-27T15:39:39",
+    "text": "limitedPosts.forEach((post, idx) => {\n    let dateStr = '';\n    try {\n        const date = new Date(post.date);\n        dateStr = date.toLocaleString('ru-RU', {\n            day: '2-digit', month: '2-digit', year: 'numeric',\n            hour: '2-digit', minute: '2-digit'\n        });\n    } catch (e) {…",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMqaaG6u7NE0ahsDkpMihkzdKj8q8kAAqKOAALUfxBJwOBs-AS9MdQ6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T15:39:39",
+    "text": "",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMraaG6u6R-VRrpSCHxHxqk1PRz6RYAAqaOAALUfxBJCbJClHjiJ4A6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T15:39:39",
+    "text": "",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMoaaG5Qmufyl5v2R5VYOr4uy0vb4cAAo6OAALUfxBJdSA-XffcTsw6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T15:36:30",
+    "text": "🏗 СтройБилд Групп | Ваш универсальный строительный партнер\n\nОт заливки чернового пола до идеального глянца. Обеспечиваем полный цикл работ с бетоном и не только.\n\nКлючевые направления:\n\n✅ Работы с бетоном:\n· Заливка и устройство стяжек\n· Механизированная затирка топингом\n· Шлифовка и полировка до зе…",
+    "has_media": true,
+    "media_file_id": "AgACAgIAAyEFAATBZ8rPAAMpaaG5_gOfO_XmGPzIrhbGX_1MBsAAAoYZaxvUfxBJ6SWlTtzRIrkBAAMCAAN5AAM6BA",
+    "media_type": "photo"
+  },
+  {
+    "date": "2026-02-27T15:33:22",
+    "text": "🏗 СтройБилд Групп|Технология прочности:\n\nнарезка швов в бетоне\nПроцесс продолжается! После филигранной затирки бетонной плиты наступает следующий ответственный этап — нарезка деформационных швов.\nНаши специалисты выполняют эту работу точно в срок, когда бетон набрал достаточную прочность, но еще сох…",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMoaaG5Qmufyl5v2R5VYOr4uy0vb4cAAo6OAALUfxBJdSA-XffcTsw6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T13:06:45",
+    "text": "ТЕСТ№",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMnaaGW5Uww4Mt_jhaXFluGiz0eOS0AAreMAALUfxBJ6lT4EqqMhqo6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T13:06:17",
+    "text": "ТЕСТ2",
+    "has_media": true,
+    "media_file_id": "BAACAgIAAyEFAATBZ8rPAAMmaaGWyPmmHne3_vZaSkG9uTgn6dYAAq-MAALUfxBJQnJaXVZ7Fws6BA",
+    "media_type": "video"
+  },
+  {
+    "date": "2026-02-27T13:05:40",
+    "text": "ТЕСТ1",
+    "has_media": true,
+    "media_file_id": "AgACAgIAAyEFAATBZ8rPAAMlaaGWpIsR7-p9t4Gpxz1nBaPl8ioAAucXaxvUfxBJf-Trz5DQmWkBAAMCAAN5AAM6BA",
+    "media_type": "photo"
+  }
+]
